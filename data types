@@ -1,0 +1,34 @@
+# integers
+
+a=int(input("enter a number:   "))
+print(a)
+print(type(a))
+
+# float
+
+b=float(input("enter a float number:"))
+print(b)
+print(type(b))
+
+# string
+
+c=str(input("enter a name:"))
+print(c)
+print(type(c))
+
+# boolean
+
+d= bool(input("enter a boolean value:"))
+print(d)
+print(type(d)) 
+e= bool(input("enter a boolean value:"))
+print(e)
+print(type(e))
+
+# complex
+
+f=complex(input("enter a complex number:"))
+print(f)
+print(type(f))
+
+
